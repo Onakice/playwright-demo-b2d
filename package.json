@@ -1,0 +1,23 @@
+{
+  "name": "playwright-demo-b2d",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "serve": "npx http-server ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@playwright/test": "^1.60.0",
+    "playwright": "^1.60.0"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1",
+    "monocart-reporter": "^2.11.2",
+    "ortoni-report": "^4.0.8"
+  }
+}

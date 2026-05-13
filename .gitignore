@@ -1,0 +1,4 @@
+node_modules/
+ortoni-report/
+playwright-report/
+test-results/
